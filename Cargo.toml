@@ -1,0 +1,12 @@
+[package]
+name = "mlir-attr-gen"
+version = "0.0.0"
+edition = "2024"
+
+[dependencies]
+tblgen = "0.6.0"
+serde = { version="1.0.219", features=["std", "derive"] }
+serde_json = "1.0.143"
+getset = "0.1.6"
+cc = "1.2.37"
+regex = "1.11.2"
